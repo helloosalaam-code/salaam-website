@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://salaam-college.netlify.app/sitemap.xml
